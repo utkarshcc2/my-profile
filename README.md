@@ -1,38 +1,18 @@
-# Hi 👋, I'm Utkarsh Srivastava
+# 💫 About Me:
+🔭 I'm currently working on Python projects & Data Analysis<br>🌱 I'm currently learning Pandas, NumPy, Machine Learning<br>👨‍💻 All of my projects are available at https://github.com/utkarshcc2<br>💬 Ask me about Python, Data Analysis, SQL<br>📫 How to reach me: 7utkarsh.srivastava@gmail.com<br>⚡ Fun fact: I love turning raw data into meaningful insights!
 
-### A passionate Python & Data enthusiast from India
 
-![Profile Views](https://komarev.com/ghpvc/?username=utkarshcc2&label=Profile%20views&color=0e75b6&style=flat)
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/utkarsh-srivastava-095265305) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:7utkarsh.srivastava@gmail.com) 
 
-- 🔭 I'm currently working on **Python projects & Data Analysis**
-- 🌱 I'm currently learning **Pandas, NumPy, Machine Learning**
-- 👨‍💻 All of my projects are available at https://github.com/utkarshcc2
-- 💬 Ask me about **Python, Data Analysis, SQL**
-- 📫 How to reach me: **7utkarsh.srivastava@gmail.com**
-- ⚡ Fun fact: **I love turning raw data into meaningful insights!**
-
----
-
-### 🔗 Connect with me:
-
-[![LinkedIn](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg)](www.linkedin.com/in/utkarsh-srivastava-095265305)
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=utkarshcc2&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=utkarshcc2&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=utkarshcc2&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=utkarshcc2&icon=0&color=0)](https://visitcount.itsvg.in)
 
-### 🛠️ Languages and Tools:
-
-![Python](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)
-![Pandas](https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg)
-![MySQL](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg)
-![Git](https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg)
-![VS Code](https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg)
-
----
-
-### 📊 GitHub Stats:
-
-![Utkarsh's GitHub stats](https://github-readme-stats.vercel.app/api?username=utkarshcc2&show_icons=true&locale=en)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=utkarshcc2&show_icons=true&locale=en&layout=compact)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=utkarshcc2&)
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
