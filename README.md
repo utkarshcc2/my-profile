@@ -1,4 +1,6 @@
-# 💫 About Me:
+# 💫 About Me: 
+# Hi 👋, I'm Utkarsh Srivastava
+### A passionate Python & Data enthusiast from India
 🔭 I'm currently working on Python projects & Data Analysis<br>🌱 I'm currently learning Pandas, NumPy, Machine Learning<br>👨‍💻 All of my projects are available at https://github.com/utkarshcc2<br>💬 Ask me about Python, Data Analysis, SQL<br>📫 How to reach me: 7utkarsh.srivastava@gmail.com<br>⚡ Fun fact: I love turning raw data into meaningful insights!
 
 
