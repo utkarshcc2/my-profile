@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Utkarsh Srivastava">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#111834" />
+      <stop offset="100%" stop-color="#0B192C" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="240" rx="18" fill="url(#bg)" />
+  <rect width="1200" height="240" rx="18" fill="url(#glow1)" />
+  <rect width="1200" height="240" rx="18" fill="url(#glow2)" />
+  <rect x="1.5" y="1.5" width="1197" height="237" rx="17" fill="none" stroke="#818CF8" stroke-opacity="0.30" stroke-width="1.5" />
+
+  <rect x="460" y="38" width="280" height="28" rx="14" fill="#6366F1" fill-opacity="0.18" stroke="#818CF8" stroke-opacity="0.45" />
+  <text x="600" y="57" text-anchor="middle" fill="#C7D2FE" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2">DELHI-NCR, INDIA • SRMIST</text>
+
+  <text x="600" y="122" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.5">Utkarsh Srivastava</text>
+  <rect x="430" y="138" width="340" height="3.5" rx="2" fill="url(#accent)" />
+
+  <text x="600" y="176" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19" font-weight="500">Computer Science &amp; IT Undergraduate  •  Python, AI/ML &amp; Data Analytics</text>
+  <text x="600" y="205" text-anchor="middle" fill="#7DD3FC" font-family="Consolas, monospace" font-size="14">Generative AI  |  RAG Pipelines  |  NLP  |  SQL  |  Software Development</text>
+</svg>
