@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="295" viewBox="0 0 920 295" role="img" aria-label="Utkarsh Srivastava Interactive Terminal Card">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D18" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="termHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#131B2E" />
+      <stop offset="100%" stop-color="#18223A" />
+    </linearGradient>
+    <linearGradient id="eqGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect width="920" height="295" rx="14" fill="url(#termBg)" stroke="#334155" stroke-width="1.5" />
+
+  <!-- Top Bar -->
+  <path d="M 1 14 Q 1 1 14 1 L 906 1 Q 919 1 919 14 L 919 38 L 1 38 Z" fill="url(#termHeader)" />
+  <line x1="1" y1="38" x2="919" y2="38" stroke="#334155" stroke-width="1" />
+
+  <!-- Window Controls -->
+  <circle cx="24" cy="20" r="6" fill="#FF5F56" />
+  <circle cx="44" cy="20" r="6" fill="#FFBD2E" />
+  <circle cx="64" cy="20" r="6" fill="#27C93F" />
+
+  <!-- Terminal Title -->
+  <text x="460" y="24" text-anchor="middle" fill="#94A3B8" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="600">utkarsh@srmist: ~/profile — zsh</text>
+
+  <!-- Top Right Live Indicator -->
+  <circle cx="808" cy="20" r="4" fill="#34D399">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="820" y="24" fill="#34D399" font-family="Consolas, Courier New, monospace" font-size="11.5" font-weight="700">ACTIVE</text>
+
+  <!-- Command 1 -->
+  <text x="26" y="72" font-family="Consolas, Courier New, monospace" font-size="13.5">
+    <tspan fill="#22D3EE" font-weight="700">utkarsh@srmist</tspan><tspan fill="#64748B">:</tspan><tspan fill="#818CF8">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#F8FAFC">whoami</tspan>
+  </text>
+  <text x="40" y="95" fill="#CBD5E1" font-family="Consolas, Courier New, monospace" font-size="13">
+    Utkarsh Srivastava  |  B.Tech CSE &amp; IT @ SRMIST (2023–2027)  |  Delhi-NCR, India
+  </text>
+
+  <!-- Command 2 -->
+  <text x="26" y="130" font-family="Consolas, Courier New, monospace" font-size="13.5">
+    <tspan fill="#22D3EE" font-weight="700">utkarsh@srmist</tspan><tspan fill="#64748B">:</tspan><tspan fill="#818CF8">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#F8FAFC">cat focus_areas.txt</tspan>
+  </text>
+  <text x="40" y="153" fill="#A5B4FC" font-family="Consolas, Courier New, monospace" font-size="13">
+    Generative AI  •  RAG Pipelines  •  NLP  •  Sentiment Analysis  •  Data Analysis
+  </text>
+
+  <!-- Command 3 -->
+  <text x="26" y="188" font-family="Consolas, Courier New, monospace" font-size="13.5">
+    <tspan fill="#22D3EE" font-weight="700">utkarsh@srmist</tspan><tspan fill="#64748B">:</tspan><tspan fill="#818CF8">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#F8FAFC">cat core_stack.txt</tspan>
+  </text>
+  <text x="40" y="211" fill="#7DD3FC" font-family="Consolas, Courier New, monospace" font-size="13">
+    Python, C++, Java, SQL, Dart  •  LangChain, Pandas, NumPy, FastAPI, Streamlit, Flutter
+  </text>
+
+  <!-- Command 4 + Blinking Cursor -->
+  <text x="26" y="246" font-family="Consolas, Courier New, monospace" font-size="13.5">
+    <tspan fill="#22D3EE" font-weight="700">utkarsh@srmist</tspan><tspan fill="#64748B">:</tspan><tspan fill="#818CF8">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#F8FAFC">status --open</tspan>
+  </text>
+  <text x="40" y="269" fill="#6EE7B7" font-family="Consolas, Courier New, monospace" font-size="13" font-weight="600">
+    -&gt; Ready for Internships, AI/ML Collaborations &amp; Software Engineering Roles <tspan fill="#22D3EE">&#9608;<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.05s" repeatCount="indefinite" /></tspan>
+  </text>
+
+  <!-- Bottom Subtle Pulse Bar -->
+  <rect x="26" y="284" width="868" height="2" rx="1" fill="#1E293B" />
+  <rect x="26" y="284" width="210" height="2" rx="1" fill="url(#eqGrad)">
+    <animate attributeName="x" values="26;684;26" dur="5.5s" repeatCount="indefinite" />
+  </rect>
+</svg>

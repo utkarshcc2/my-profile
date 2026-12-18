@@ -1,12 +1,18 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Utkarsh Srivastava Header Banner" />
+<img src="assets/header.svg" width="100%" alt="Utkarsh Srivastava Animated Header Banner" />
 
 <br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Utkarsh%20Srivastava-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/utkarsh-srivastava-095265305)
 [![Gmail](https://img.shields.io/badge/Email-7utkarsh.srivastava%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:7utkarsh.srivastava@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-utkarshcc2-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/utkarshcc2)
+[![Repositories](https://img.shields.io/badge/Explore-Repositories-22D3EE?style=for-the-badge&logo=git&logoColor=black)](https://github.com/utkarshcc2?tab=repositories)
+![Profile Views](https://komarev.com/ghpvc/?username=utkarshcc2&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS)
+
+<br />
+
+<img src="assets/terminal.svg" width="92%" alt="Utkarsh Srivastava Interactive Terminal" />
 
 </div>
 
@@ -25,11 +31,55 @@ I enjoy solving real-world problems with software and data, with hands-on experi
 
 ---
 
-## 🎯 What I Focus On
+## 🎛️ Interactive Profile Explorer
 
-- **AI & Machine Learning:** Designing Generative AI, NLP, Sentiment Analysis, and RAG workflows that deliver grounded, reliable results.
-- **Data Analysis & Insights:** Turning raw tabular datasets into structured metrics, trends, and clear visual dashboards using `Python`, `Pandas`, and `NumPy`.
-- **Application & Database Development:** Writing modular code in `Python`, `C++`, `Java`, `Dart`, and designing relational database schemas with `SQL` & `Apache`.
+<details open>
+<summary><b>🎯 Click to explore: Focus Areas &amp; Core Strengths</b></summary>
+
+<br />
+
+- **AI, Machine Learning & RAG:** Designing Generative AI, NLP, Sentiment Analysis, and Retrieval-Augmented Generation workflows that produce structured, grounded results.
+- **Data Analysis & Insights:** Turning raw tabular datasets into clean metrics, behavioral trends, and interactive visualizations using `Python`, `Pandas`, and `NumPy`.
+- **Application & Database Development:** Writing modular software in `Python`, `C++`, `Java`, `Dart` (`Flutter`), and structuring relational schemas with `SQL`, `DBMS`, and `Apache`.
+
+</details>
+
+<details>
+<summary><b>📜 Click to view: Certifications &amp; Practical Takeaways</b></summary>
+
+<br />
+
+- **NCA-AIIO SoAI-Certified Associate**  
+  Learned MLOps concepts, model deployment workflows, AI operations, and scalable & reliable AI system management.
+- **Data Science Course**  
+  Built practical skills in data analysis, visualization, and end-to-end predictive modeling workflows with real-world datasets.
+
+</details>
+
+<details>
+<summary><b>🎓 Click to view: Education Timeline</b></summary>
+
+<br />
+
+| Qualification | Institution | Period | Location |
+| :--- | :--- | :--- | :--- |
+| **B.Tech — Computer Science & IT** | SRM Institute of Science and Technology (SRMIST) | `11/2023 – 05/2027` | Delhi-NCR, India |
+| **Senior Secondary (12th — CBSE)** | St. Vivekanand Public School | `04/2022 – 07/2023` | Etawah, India |
+| **Higher Secondary (10th — CBSE)** | Lucknow Public School | `04/2020 – 07/2021` | Sitapur, India |
+
+</details>
+
+<details>
+<summary><b>⚡ Click to view: Collaboration &amp; Contact Quick Card</b></summary>
+
+<br />
+
+- 🤝 **Open To:** Software Engineering & AI/ML Internships, Python/GenAI collaborations, and data analytics work
+- 📍 **Base:** Delhi-NCR, India
+- 📧 **Email:** [7utkarsh.srivastava@gmail.com](mailto:7utkarsh.srivastava@gmail.com)
+- 🔗 **LinkedIn:** [linkedin.com/in/utkarsh-srivastava-095265305](https://www.linkedin.com/in/utkarsh-srivastava-095265305)
+
+</details>
 
 ---
 
@@ -45,25 +95,10 @@ I enjoy solving real-world problems with software and data, with hands-on experi
 
 ---
 
-## 📜 Certifications
-
-- **NCA-AIIO SoAI-Certified Associate**  
-  Learned MLOps concepts, model deployment workflows, AI operations, and scalable & reliable AI system management.
-- **Data Science Course**  
-  Built practical skills in data analysis, visualization, and end-to-end predictive modeling workflows with real-world datasets.
-
----
-
-## 🎓 Education
-
-| Qualification | Institution | Period | Location |
-| :--- | :--- | :--- | :--- |
-| **B.Tech — Computer Science & IT** | SRM Institute of Science and Technology (SRMIST) | `11/2023 – 05/2027` | Delhi-NCR, India |
-| **Senior Secondary (12th — CBSE)** | St. Vivekanand Public School | `04/2022 – 07/2023` | Etawah, India |
-| **Higher Secondary (10th — CBSE)** | Lucknow Public School | `04/2020 – 07/2021` | Sitapur, India |
-
----
-
 <div align="center">
-  Always open to internships, AI/ML collaborations, and software engineering opportunities.
+
+[![Connect on LinkedIn](https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/utkarsh-srivastava-095265305)
+[![Send Email](https://img.shields.io/badge/Say_Hello-Email_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:7utkarsh.srivastava@gmail.com)
+[![Browse Repos](https://img.shields.io/badge/View_Work-GitHub_Repos-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/utkarshcc2?tab=repositories)
+
 </div>
