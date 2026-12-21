@@ -53,8 +53,6 @@ I enjoy solving real-world problems with software and data, with hands-on experi
   Demonstrated foundational expertise in machine learning, deep learning, Generative AI, LLMs, and cloud AI services on Oracle Cloud Infrastructure.
 - **Oracle Cloud Infrastructure Certified Foundations Associate** — [View Certificate](certificates/oracle-oci-foundations.pdf)  
   Demonstrated core knowledge of cloud architecture, compute, storage, networking, IAM security, and pricing on Oracle Cloud Infrastructure.
-- **NCA-AIIO SoAI-Certified Associate**  
-  Learned MLOps concepts, model deployment workflows, AI operations, and scalable & reliable AI system management.
 
 </details>
 
