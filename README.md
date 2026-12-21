@@ -22,12 +22,12 @@
 
 Hi! I'm **Utkarsh Srivastava**, a **Computer Science and Information Technology** student at **SRM Institute of Science and Technology (SRMIST)** (`Delhi-NCR, India`).
 
-I enjoy solving real-world problems with software and data, with hands-on experience in **Python, C++, Java, SQL, Flutter**, and **Machine Learning / Generative AI**. My main focus is building practical, user-friendly AI tools, Retrieval-Augmented Generation (RAG) workflows, and clean data-driven applications.
+I enjoy solving real-world problems with software and data, with hands-on experience in **Python, SQL, C++, Java**, and **Generative AI**. Certified in **Oracle Cloud Infrastructure** and **AI Foundations**, my focus is building practical, user-friendly web apps across document Q&A (**RAG**), **sentiment analytics**, and **Text-to-SQL**.
 
 - 🎓 Currently pursuing **B.Tech in Computer Science & Information Technology** (`2023 – 2027`)
-- 🧠 Exploring **Generative AI, RAG architectures, NLP**, and **Data Analysis**
-- 🛠️ Comfortable working across **Python backends, databases (SQL/DBMS)**, and **mobile/web app development**
-- 💡 Driven by curiosity, continuous learning, and turning ideas into working products
+- 🏅 **2× Oracle Certified** — *OCI AI Foundations Associate* & *OCI Foundations Associate*
+- 🧠 Exploring **Generative AI, RAG architectures, NLP**, and **Text-to-SQL**
+- 🛠️ Comfortable working across **Python backends (`FastAPI`), databases (`SQL`/`SQLite`), Docker**, and **CI workflows**
 
 ---
 
@@ -88,10 +88,10 @@ I enjoy solving real-world problems with software and data, with hands-on experi
 | Area | Skills |
 | :--- | :--- |
 | **Programming Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) |
-| **AI / ML & NLP** | `Machine Learning` • `Generative AI` • `NLP` • `RAG` • `Sentiment Analysis` • `LangChain` |
+| **AI / ML & NLP** | `Machine Learning` • `Generative AI` • `NLP` • `RAG` • `Sentiment Analysis` • `Text-to-SQL` • `LangChain` |
 | **Data & Analytics** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white) `Data Analysis` • `Data Visualization` |
 | **App & Backend Development** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=black) ![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white) |
-| **Tools & Platforms** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) `DBMS` |
+| **Tools & Platforms** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) `DBMS` |
 
 ---
 
