@@ -118,7 +118,7 @@ I build practical, user-friendly software across **Generative AI, RAG document Q
 
 ---
 
-## 🎛️ Interactive Profile Explorer
+## Credentials & Focus
 
 <details open>
 <summary><b>🎯 Focus Areas &amp; Engineering Approach</b></summary>
