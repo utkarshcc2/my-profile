@@ -42,7 +42,7 @@ I build practical, user-friendly software across **Generative AI, RAG document Q
     <td width="50%" valign="top">
       <h3 align="center">📚 AI Study Assistant</h3>
       <a href="https://ai-study-assistant-zkbk.onrender.com/">
-        <img src="https://raw.githubusercontent.com/utkarshcc2/Ai-Study-Assistant/main/docs/screenshots/hero-landing.png" width="100%" alt="AI Study Assistant Live Dashboard" />
+        <img src="assets/previews/ai-study-assistant.png" width="100%" alt="AI Study Assistant Live Dashboard" />
       </a>
       <p align="center">
         <sub><b>PDF, PPTX &amp; Image RAG Platform</b><br />Hybrid <code>FAISS + BM25</code> search, offline <code>RapidOCR</code>, SSE streaming chat with highlighted page citations, 3D flashcards, study guides &amp; MCQs.</sub>
@@ -95,7 +95,7 @@ I build practical, user-friendly software across **Generative AI, RAG document Q
     <td width="50%" valign="top">
       <h3 align="center">🔗 SnapLink</h3>
       <a href="https://snaplink-2qde.onrender.com/">
-        <img src="https://raw.githubusercontent.com/utkarshcc2/SnapLink/main/docs/screenshots/dashboard.png" width="100%" alt="SnapLink Live Dashboard" />
+        <img src="assets/previews/snaplink.png" width="100%" alt="SnapLink Live Dashboard" />
       </a>
       <p align="center">
         <sub><b>URL Shortener &amp; Click Analytics</b><br />Base62 short codes, custom aliases, link expiration, HTTP 302 redirects, PNG QR codes, sliding-window rate limiting, click charts &amp; CSV export.</sub>
