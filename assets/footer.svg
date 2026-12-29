@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="106" viewBox="0 0 960 106" role="img" aria-label="Utkarsh Srivastava Footer">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0F172F" />
+      <stop offset="100%" stop-color="#0B192C" />
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.32" />
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18" />
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.18" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect width="960" height="106" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="960" height="106" fill="url(#fBg)" />
+    <path d="M 0 64 Q 160 40 320 64 T 640 64 T 960 64 L 960 106 L 0 106 Z" fill="url(#wave2)">
+      <animate attributeName="d" values="M 0 64 Q 160 40 320 64 T 640 64 T 960 64 L 960 106 L 0 106 Z;M 0 64 Q 160 84 320 64 T 640 64 T 960 64 L 960 106 L 0 106 Z;M 0 64 Q 160 40 320 64 T 640 64 T 960 64 L 960 106 L 0 106 Z" dur="8s" repeatCount="indefinite" />
+    </path>
+    <path d="M 0 74 Q 240 54 480 74 T 960 74 L 960 106 L 0 106 Z" fill="url(#wave1)">
+      <animate attributeName="d" values="M 0 74 Q 240 54 480 74 T 960 74 L 960 106 L 0 106 Z;M 0 74 Q 240 92 480 74 T 960 74 L 960 106 L 0 106 Z;M 0 74 Q 240 54 480 74 T 960 74 L 960 106 L 0 106 Z" dur="6.5s" repeatCount="indefinite" />
+    </path>
+    <text x="480" y="39" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.4">Build clean. Ship live. Test honestly.</text>
+    <text x="480" y="61" text-anchor="middle" fill="#94A3B8" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="11.5">Thanks for stopping by — open to SWE &amp; AI/ML internships and collaborations</text>
+  </g>
+  <rect x="1" y="1" width="958" height="104" rx="13.5" fill="none" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1.3" />
+</svg>

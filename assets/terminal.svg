@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="334" viewBox="0 0 940 334" role="img" aria-label="Utkarsh Srivastava Developer Terminal">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="342" viewBox="0 0 960 342" role="img" aria-label="Utkarsh Srivastava Developer Terminal">
   <defs>
     <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070B14" />
@@ -55,22 +55,22 @@
       <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
     </linearGradient>
 
-    <clipPath id="railClip1"><rect x="612" y="114" width="286" height="5" rx="2.5" /></clipPath>
-    <clipPath id="railClip2"><rect x="612" y="142" width="286" height="5" rx="2.5" /></clipPath>
-    <clipPath id="railClip3"><rect x="612" y="170" width="286" height="5" rx="2.5" /></clipPath>
-    <clipPath id="railClip4"><rect x="612" y="198" width="286" height="5" rx="2.5" /></clipPath>
+    <clipPath id="railClip1"><rect x="622" y="116" width="296" height="5" rx="2.5" /></clipPath>
+    <clipPath id="railClip2"><rect x="622" y="144" width="296" height="5" rx="2.5" /></clipPath>
+    <clipPath id="railClip3"><rect x="622" y="172" width="296" height="5" rx="2.5" /></clipPath>
+    <clipPath id="railClip4"><rect x="622" y="200" width="296" height="5" rx="2.5" /></clipPath>
   </defs>
 
   <!-- Main Outer Terminal Window -->
-  <rect width="940" height="334" rx="15" fill="url(#termBg)" />
-  <rect width="940" height="334" rx="15" fill="url(#termGrid)" />
-  <rect width="940" height="334" rx="15" fill="url(#termGlowLeft)" />
-  <rect width="940" height="334" rx="15" fill="url(#termGlowRight)" />
-  <rect x="1" y="1" width="938" height="332" rx="14.5" fill="none" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1.5" />
+  <rect width="960" height="342" rx="15" fill="url(#termBg)" />
+  <rect width="960" height="342" rx="15" fill="url(#termGrid)" />
+  <rect width="960" height="342" rx="15" fill="url(#termGlowLeft)" />
+  <rect width="960" height="342" rx="15" fill="url(#termGlowRight)" />
+  <rect x="1" y="1" width="958" height="340" rx="14.5" fill="none" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1.5" />
 
   <!-- Title Bar -->
-  <path d="M 1.5 15 Q 1.5 1.5 15 1.5 L 925 1.5 Q 938.5 1.5 938.5 15 L 938.5 40 L 1.5 40 Z" fill="url(#termHeader)" />
-  <line x1="1.5" y1="40" x2="938.5" y2="40" stroke="#334155" stroke-opacity="0.85" stroke-width="1" />
+  <path d="M 1.5 15 Q 1.5 1.5 15 1.5 L 945 1.5 Q 958.5 1.5 958.5 15 L 958.5 40 L 1.5 40 Z" fill="url(#termHeader)" />
+  <line x1="1.5" y1="40" x2="958.5" y2="40" stroke="#334155" stroke-opacity="0.85" stroke-width="1" />
 
   <!-- macOS Traffic Lights -->
   <circle cx="24" cy="20.5" r="6" fill="#FF5F56" />
@@ -78,153 +78,153 @@
   <circle cx="64" cy="20.5" r="6" fill="#27C93F" />
 
   <!-- Window Title & Active Badge -->
-  <text x="470" y="24.5" text-anchor="middle" fill="#94A3B8" font-family="Consolas, Courier New, monospace" font-size="12.5" font-weight="600">utkarsh@srmist: ~/profile — zsh</text>
+  <text x="480" y="24.5" text-anchor="middle" fill="#94A3B8" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="12.5" font-weight="600">utkarsh@srmist: ~/profile — zsh</text>
 
-  <rect x="816" y="10" width="102" height="21" rx="10.5" fill="#10B981" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.40" />
-  <circle cx="831" cy="20.5" r="3.8" fill="#34D399">
+  <rect x="836" y="10" width="102" height="21" rx="10.5" fill="#10B981" fill-opacity="0.14" stroke="#34D399" stroke-opacity="0.40" />
+  <circle cx="851" cy="20.5" r="3.8" fill="#34D399">
     <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite" />
   </circle>
-  <text x="842" y="24" fill="#6EE7B7" font-family="Consolas, Courier New, monospace" font-size="10.8" font-weight="700" letter-spacing="0.8">ONLINE</text>
+  <text x="862" y="24" fill="#6EE7B7" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10.8" font-weight="700" letter-spacing="0.8">ONLINE</text>
 
   <!-- LEFT PANE: Interactive Shell Output -->
   <!-- Command 1: profile info -->
-  <text x="26" y="68" font-family="Consolas, Courier New, monospace" font-size="12.5">
+  <text x="26" y="70" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="12.5">
     <tspan fill="#22D3EE" font-weight="700">utkarsh@srmist</tspan><tspan fill="#64748B">:</tspan><tspan fill="#818CF8">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#F8FAFC" font-weight="600">utkarsh --info</tspan>
   </text>
-  <text x="36" y="89" font-family="Consolas, Courier New, monospace" font-size="12">
-    <tspan fill="#64748B">&#9500;&#9472;</tspan><tspan x="56" fill="#94A3B8">Role</tspan><tspan x="108" fill="#64748B">:</tspan><tspan x="122" fill="#E2E8F0">B.Tech CSE &amp; IT Undergraduate (2023&#8211;2027)</tspan>
+  <text x="36" y="92" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="12">
+    <tspan fill="#64748B">&#9500;&#9472;</tspan><tspan x="56" fill="#94A3B8">Role</tspan><tspan x="116" fill="#64748B">:</tspan><tspan x="130" fill="#E2E8F0">B.Tech CSE &amp; IT (SRMIST, 2023&#8211;2027)</tspan>
   </text>
-  <text x="36" y="108" font-family="Consolas, Courier New, monospace" font-size="12">
-    <tspan fill="#64748B">&#9500;&#9472;</tspan><tspan x="56" fill="#94A3B8">Campus</tspan><tspan x="108" fill="#64748B">:</tspan><tspan x="122" fill="#E2E8F0">SRMIST &#8226; Delhi-NCR, India</tspan>
+  <text x="36" y="112" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="12">
+    <tspan fill="#64748B">&#9500;&#9472;</tspan><tspan x="56" fill="#94A3B8">Certs</tspan><tspan x="116" fill="#64748B">:</tspan><tspan x="130" fill="#C7D2FE">2&#215; Oracle Cloud (OCI AI + Foundations)</tspan>
   </text>
-  <text x="36" y="127" font-family="Consolas, Courier New, monospace" font-size="12">
-    <tspan fill="#64748B">&#9492;&#9472;</tspan><tspan x="56" fill="#94A3B8">Certs</tspan><tspan x="108" fill="#64748B">:</tspan><tspan x="122" fill="#C7D2FE">NCA-AIIO SoAI-Certified &#8226; Data Science</tspan>
+  <text x="36" y="132" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="12">
+    <tspan fill="#64748B">&#9492;&#9472;</tspan><tspan x="56" fill="#94A3B8">Shipped</tspan><tspan x="116" fill="#64748B">:</tspan><tspan x="130" fill="#6EE7B7">4 Live Web Apps (Render + Docker + CI)</tspan>
   </text>
 
-  <!-- Command 2: domains.json -->
-  <text x="26" y="158" font-family="Consolas, Courier New, monospace" font-size="12.5">
-    <tspan fill="#22D3EE" font-weight="700">utkarsh@srmist</tspan><tspan fill="#64748B">:</tspan><tspan fill="#818CF8">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#F8FAFC" font-weight="600">cat domains.json</tspan>
+  <!-- Command 2: stack.json -->
+  <text x="26" y="164" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="12.5">
+    <tspan fill="#22D3EE" font-weight="700">utkarsh@srmist</tspan><tspan fill="#64748B">:</tspan><tspan fill="#818CF8">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#F8FAFC" font-weight="600">cat stack.json</tspan>
   </text>
-  <text x="36" y="177" fill="#64748B" font-family="Consolas, Courier New, monospace" font-size="12">{</text>
-  <text x="48" y="195" font-family="Consolas, Courier New, monospace" font-size="12">
-    <tspan fill="#818CF8">"ai_ml"</tspan><tspan x="102" fill="#64748B">:</tspan><tspan x="115" fill="#A5B4FC">["Generative AI", "RAG", "NLP", "Sentiment"],</tspan>
+  <text x="36" y="184" fill="#64748B" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="12">{</text>
+  <text x="48" y="203" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="12">
+    <tspan fill="#818CF8">"ai_ml"</tspan><tspan x="104" fill="#64748B">:</tspan><tspan x="118" fill="#A5B4FC">["GenAI", "RAG", "Text-to-SQL", "NLP"],</tspan>
   </text>
-  <text x="48" y="213" font-family="Consolas, Courier New, monospace" font-size="12">
-    <tspan fill="#22D3EE">"data"</tspan><tspan x="102" fill="#64748B">:</tspan><tspan x="115" fill="#7DD3FC">["Python", "Pandas", "NumPy", "Analytics"],</tspan>
+  <text x="48" y="222" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="12">
+    <tspan fill="#22D3EE">"data"</tspan><tspan x="104" fill="#64748B">:</tspan><tspan x="118" fill="#7DD3FC">["Python", "Pandas", "Chart.js", "SQL"],</tspan>
   </text>
-  <text x="48" y="231" font-family="Consolas, Courier New, monospace" font-size="12">
-    <tspan fill="#C084FC">"apps"</tspan><tspan x="102" fill="#64748B">:</tspan><tspan x="115" fill="#DDD6FE">["FastAPI", "Streamlit", "Flutter", "SQL"]</tspan>
+  <text x="48" y="241" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="12">
+    <tspan fill="#C084FC">"ship"</tspan><tspan x="104" fill="#64748B">:</tspan><tspan x="118" fill="#DDD6FE">["FastAPI", "SQLite", "Docker", "Pytest"]</tspan>
   </text>
-  <text x="36" y="249" fill="#64748B" font-family="Consolas, Courier New, monospace" font-size="12">}</text>
+  <text x="36" y="260" fill="#64748B" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="12">}</text>
 
   <!-- Command 3: live status prompt with blinking cursor -->
-  <text x="26" y="280" font-family="Consolas, Courier New, monospace" font-size="12.5">
+  <text x="26" y="289" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="12.5">
     <tspan fill="#22D3EE" font-weight="700">utkarsh@srmist</tspan><tspan fill="#64748B">:</tspan><tspan fill="#818CF8">~</tspan><tspan fill="#64748B">$ </tspan><tspan fill="#F8FAFC" font-weight="600">./availability --check</tspan>
   </text>
-  <text x="36" y="301" font-family="Consolas, Courier New, monospace" font-size="12.2" font-weight="600">
-    <tspan fill="#34D399">&#9679; READY</tspan><tspan fill="#64748B"> | </tspan><tspan fill="#6EE7B7">Open to Internships &amp; AI/ML / SWE Roles </tspan><tspan fill="#22D3EE">&#9608;<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.05s" repeatCount="indefinite" /></tspan>
+  <text x="36" y="310" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="12.2" font-weight="600">
+    <tspan fill="#34D399">&#9679; READY</tspan><tspan fill="#64748B"> | </tspan><tspan fill="#6EE7B7">Open to SWE &amp; AI/ML Internships </tspan><tspan fill="#22D3EE">&#9608;<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.05s" repeatCount="indefinite" /></tspan>
   </text>
 
   <!-- Center Vertical Divider -->
-  <line x1="572" y1="54" x2="572" y2="306" stroke="#334155" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 4" />
+  <line x1="582" y1="54" x2="582" y2="312" stroke="#334155" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 4" />
 
-  <!-- RIGHT PANE: Profile Telemetry & Stack Matrix -->
-  <rect x="592" y="54" width="326" height="252" rx="11" fill="#0B1222" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.75" stroke-width="1" />
+  <!-- RIGHT PANE: Focus Radar & Core Stack Chips -->
+  <rect x="602" y="54" width="336" height="258" rx="11" fill="#0B1222" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.75" stroke-width="1" />
 
   <!-- Right Panel Header -->
-  <text x="612" y="77" fill="#C7D2FE" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">FOCUS RADAR</text>
-  <text x="898" y="77" text-anchor="end" fill="#64748B" font-family="Consolas, Courier New, monospace" font-size="10.5">LIVE TELEMETRY</text>
-  <line x1="612" y1="88" x2="898" y2="88" stroke="#1E293B" stroke-width="1" />
+  <text x="622" y="78" fill="#C7D2FE" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">FOCUS RADAR</text>
+  <text x="918" y="78" text-anchor="end" fill="#64748B" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10.5">LIVE STACK</text>
+  <line x1="622" y1="89" x2="918" y2="89" stroke="#1E293B" stroke-width="1" />
 
   <!-- Signal Track 1 -->
-  <text x="612" y="106" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.2" font-weight="600">GenAI • RAG Pipelines • NLP</text>
-  <text x="898" y="106" text-anchor="end" fill="#818CF8" font-family="Consolas, Courier New, monospace" font-size="10">ACTIVE</text>
-  <rect x="612" y="114" width="286" height="5" rx="2.5" fill="#1E293B" />
-  <rect x="612" y="114" width="286" height="5" rx="2.5" fill="#6366F1" fill-opacity="0.32" />
+  <text x="622" y="108" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.2" font-weight="600">GenAI • RAG • Text-to-SQL</text>
+  <text x="918" y="108" text-anchor="end" fill="#818CF8" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10">ACTIVE</text>
+  <rect x="622" y="116" width="296" height="5" rx="2.5" fill="#1E293B" />
+  <rect x="622" y="116" width="296" height="5" rx="2.5" fill="#6366F1" fill-opacity="0.32" />
   <g clip-path="url(#railClip1)">
-    <rect x="512" y="114" width="110" height="5" rx="2.5" fill="url(#pulseIndigo)">
-      <animate attributeName="x" values="500;910" dur="2.6s" repeatCount="indefinite" />
+    <rect x="522" y="116" width="110" height="5" rx="2.5" fill="url(#pulseIndigo)">
+      <animate attributeName="x" values="510;930" dur="2.6s" repeatCount="indefinite" />
     </rect>
   </g>
 
   <!-- Signal Track 2 -->
-  <text x="612" y="134" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.2" font-weight="600">Python • Pandas • Data Analysis</text>
-  <text x="898" y="134" text-anchor="end" fill="#22D3EE" font-family="Consolas, Courier New, monospace" font-size="10">ACTIVE</text>
-  <rect x="612" y="142" width="286" height="5" rx="2.5" fill="#1E293B" />
-  <rect x="612" y="142" width="286" height="5" rx="2.5" fill="#22D3EE" fill-opacity="0.28" />
+  <text x="622" y="136" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.2" font-weight="600">FastAPI • SQLite • REST APIs</text>
+  <text x="918" y="136" text-anchor="end" fill="#22D3EE" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10">ACTIVE</text>
+  <rect x="622" y="144" width="296" height="5" rx="2.5" fill="#1E293B" />
+  <rect x="622" y="144" width="296" height="5" rx="2.5" fill="#22D3EE" fill-opacity="0.28" />
   <g clip-path="url(#railClip2)">
-    <rect x="512" y="142" width="110" height="5" rx="2.5" fill="url(#pulseCyan)">
-      <animate attributeName="x" values="500;910" begin="0.65s" dur="2.6s" repeatCount="indefinite" />
+    <rect x="522" y="144" width="110" height="5" rx="2.5" fill="url(#pulseCyan)">
+      <animate attributeName="x" values="510;930" begin="0.65s" dur="2.6s" repeatCount="indefinite" />
     </rect>
   </g>
 
   <!-- Signal Track 3 -->
-  <text x="612" y="162" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.2" font-weight="600">SQL • DBMS • Backend APIs</text>
-  <text x="898" y="162" text-anchor="end" fill="#C084FC" font-family="Consolas, Courier New, monospace" font-size="10">ACTIVE</text>
-  <rect x="612" y="170" width="286" height="5" rx="2.5" fill="#1E293B" />
-  <rect x="612" y="170" width="286" height="5" rx="2.5" fill="#A855F7" fill-opacity="0.28" />
+  <text x="622" y="164" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.2" font-weight="600">Pandas • Chart.js • Analytics</text>
+  <text x="918" y="164" text-anchor="end" fill="#C084FC" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10">ACTIVE</text>
+  <rect x="622" y="172" width="296" height="5" rx="2.5" fill="#1E293B" />
+  <rect x="622" y="172" width="296" height="5" rx="2.5" fill="#A855F7" fill-opacity="0.28" />
   <g clip-path="url(#railClip3)">
-    <rect x="512" y="170" width="110" height="5" rx="2.5" fill="url(#pulseViolet)">
-      <animate attributeName="x" values="500;910" begin="1.3s" dur="2.6s" repeatCount="indefinite" />
+    <rect x="522" y="172" width="110" height="5" rx="2.5" fill="url(#pulseViolet)">
+      <animate attributeName="x" values="510;930" begin="1.3s" dur="2.6s" repeatCount="indefinite" />
     </rect>
   </g>
 
   <!-- Signal Track 4 -->
-  <text x="612" y="190" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.2" font-weight="600">Flutter • C++ • Java</text>
-  <text x="898" y="190" text-anchor="end" fill="#34D399" font-family="Consolas, Courier New, monospace" font-size="10">ACTIVE</text>
-  <rect x="612" y="198" width="286" height="5" rx="2.5" fill="#1E293B" />
-  <rect x="612" y="198" width="286" height="5" rx="2.5" fill="#10B981" fill-opacity="0.28" />
+  <text x="622" y="192" fill="#E2E8F0" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.2" font-weight="600">Docker • GitHub CI • Pytest</text>
+  <text x="918" y="192" text-anchor="end" fill="#34D399" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10">ACTIVE</text>
+  <rect x="622" y="200" width="296" height="5" rx="2.5" fill="#1E293B" />
+  <rect x="622" y="200" width="296" height="5" rx="2.5" fill="#10B981" fill-opacity="0.28" />
   <g clip-path="url(#railClip4)">
-    <rect x="512" y="198" width="110" height="5" rx="2.5" fill="url(#pulseEmerald)">
-      <animate attributeName="x" values="500;910" begin="1.95s" dur="2.6s" repeatCount="indefinite" />
+    <rect x="522" y="200" width="110" height="5" rx="2.5" fill="url(#pulseEmerald)">
+      <animate attributeName="x" values="510;930" begin="1.95s" dur="2.6s" repeatCount="indefinite" />
     </rect>
   </g>
 
-  <!-- Right Panel Divider + Tech Matrix Chips -->
-  <line x1="612" y1="214" x2="898" y2="214" stroke="#1E293B" stroke-width="1" />
+  <!-- Right Panel Divider + Tech Matrix Chips (3 x 4 grid) -->
+  <line x1="622" y1="217" x2="918" y2="217" stroke="#1E293B" stroke-width="1" />
 
   <!-- Row 1 Chips -->
-  <rect x="612" y="223" width="67" height="21" rx="5" fill="#1E293B" fill-opacity="0.85" stroke="#475569" stroke-opacity="0.5" />
-  <text x="645.5" y="237" text-anchor="middle" fill="#93C5FD" font-family="Consolas, Courier New, monospace" font-size="10.5" font-weight="600">Python</text>
+  <rect x="622" y="227" width="69" height="21" rx="5" fill="#1E293B" fill-opacity="0.88" stroke="#475569" stroke-opacity="0.55" />
+  <text x="656.5" y="241" text-anchor="middle" fill="#93C5FD" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10.5" font-weight="600">Python</text>
 
-  <rect x="685" y="223" width="67" height="21" rx="5" fill="#1E293B" fill-opacity="0.85" stroke="#475569" stroke-opacity="0.5" />
-  <text x="718.5" y="237" text-anchor="middle" fill="#93C5FD" font-family="Consolas, Courier New, monospace" font-size="10.5" font-weight="600">C++</text>
+  <rect x="698" y="227" width="69" height="21" rx="5" fill="#1E293B" fill-opacity="0.88" stroke="#475569" stroke-opacity="0.55" />
+  <text x="732.5" y="241" text-anchor="middle" fill="#93C5FD" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10.5" font-weight="600">C++</text>
 
-  <rect x="758" y="223" width="67" height="21" rx="5" fill="#1E293B" fill-opacity="0.85" stroke="#475569" stroke-opacity="0.5" />
-  <text x="791.5" y="237" text-anchor="middle" fill="#93C5FD" font-family="Consolas, Courier New, monospace" font-size="10.5" font-weight="600">Java</text>
+  <rect x="774" y="227" width="69" height="21" rx="5" fill="#1E293B" fill-opacity="0.88" stroke="#475569" stroke-opacity="0.55" />
+  <text x="808.5" y="241" text-anchor="middle" fill="#93C5FD" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10.5" font-weight="600">Java</text>
 
-  <rect x="831" y="223" width="67" height="21" rx="5" fill="#1E293B" fill-opacity="0.85" stroke="#475569" stroke-opacity="0.5" />
-  <text x="864.5" y="237" text-anchor="middle" fill="#93C5FD" font-family="Consolas, Courier New, monospace" font-size="10.5" font-weight="600">SQL</text>
+  <rect x="850" y="227" width="69" height="21" rx="5" fill="#1E293B" fill-opacity="0.88" stroke="#475569" stroke-opacity="0.55" />
+  <text x="884.5" y="241" text-anchor="middle" fill="#93C5FD" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10.5" font-weight="600">SQL</text>
 
   <!-- Row 2 Chips -->
-  <rect x="612" y="249" width="67" height="21" rx="5" fill="#312E81" fill-opacity="0.45" stroke="#6366F1" stroke-opacity="0.45" />
-  <text x="645.5" y="263" text-anchor="middle" fill="#C7D2FE" font-family="Consolas, Courier New, monospace" font-size="10.5" font-weight="600">GenAI</text>
+  <rect x="622" y="253" width="69" height="21" rx="5" fill="#312E81" fill-opacity="0.48" stroke="#6366F1" stroke-opacity="0.48" />
+  <text x="656.5" y="267" text-anchor="middle" fill="#C7D2FE" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10.5" font-weight="600">GenAI</text>
 
-  <rect x="685" y="249" width="67" height="21" rx="5" fill="#312E81" fill-opacity="0.45" stroke="#6366F1" stroke-opacity="0.45" />
-  <text x="718.5" y="263" text-anchor="middle" fill="#C7D2FE" font-family="Consolas, Courier New, monospace" font-size="10.5" font-weight="600">RAG</text>
+  <rect x="698" y="253" width="69" height="21" rx="5" fill="#312E81" fill-opacity="0.48" stroke="#6366F1" stroke-opacity="0.48" />
+  <text x="732.5" y="267" text-anchor="middle" fill="#C7D2FE" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10.5" font-weight="600">RAG</text>
 
-  <rect x="758" y="249" width="67" height="21" rx="5" fill="#312E81" fill-opacity="0.45" stroke="#6366F1" stroke-opacity="0.45" />
-  <text x="791.5" y="263" text-anchor="middle" fill="#C7D2FE" font-family="Consolas, Courier New, monospace" font-size="10.5" font-weight="600">NLP</text>
+  <rect x="774" y="253" width="69" height="21" rx="5" fill="#312E81" fill-opacity="0.48" stroke="#6366F1" stroke-opacity="0.48" />
+  <text x="808.5" y="267" text-anchor="middle" fill="#C7D2FE" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10.5" font-weight="600">FAISS</text>
 
-  <rect x="831" y="249" width="67" height="21" rx="5" fill="#312E81" fill-opacity="0.45" stroke="#6366F1" stroke-opacity="0.45" />
-  <text x="864.5" y="263" text-anchor="middle" fill="#C7D2FE" font-family="Consolas, Courier New, monospace" font-size="10.5" font-weight="600">Pandas</text>
+  <rect x="850" y="253" width="69" height="21" rx="5" fill="#312E81" fill-opacity="0.48" stroke="#6366F1" stroke-opacity="0.48" />
+  <text x="884.5" y="267" text-anchor="middle" fill="#C7D2FE" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10.5" font-weight="600">BM25</text>
 
   <!-- Row 3 Chips -->
-  <rect x="612" y="275" width="67" height="21" rx="5" fill="#0F293A" fill-opacity="0.75" stroke="#22D3EE" stroke-opacity="0.40" />
-  <text x="645.5" y="289" text-anchor="middle" fill="#7DD3FC" font-family="Consolas, Courier New, monospace" font-size="10.5" font-weight="600">FastAPI</text>
+  <rect x="622" y="279" width="69" height="21" rx="5" fill="#0F293A" fill-opacity="0.78" stroke="#22D3EE" stroke-opacity="0.42" />
+  <text x="656.5" y="293" text-anchor="middle" fill="#7DD3FC" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10.5" font-weight="600">FastAPI</text>
 
-  <rect x="685" y="275" width="67" height="21" rx="5" fill="#0F293A" fill-opacity="0.75" stroke="#22D3EE" stroke-opacity="0.40" />
-  <text x="718.5" y="289" text-anchor="middle" fill="#7DD3FC" font-family="Consolas, Courier New, monospace" font-size="10.5" font-weight="600">Streamlit</text>
+  <rect x="698" y="279" width="69" height="21" rx="5" fill="#0F293A" fill-opacity="0.78" stroke="#22D3EE" stroke-opacity="0.42" />
+  <text x="732.5" y="293" text-anchor="middle" fill="#7DD3FC" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10.5" font-weight="600">SQLite</text>
 
-  <rect x="758" y="275" width="67" height="21" rx="5" fill="#0F293A" fill-opacity="0.75" stroke="#22D3EE" stroke-opacity="0.40" />
-  <text x="791.5" y="289" text-anchor="middle" fill="#7DD3FC" font-family="Consolas, Courier New, monospace" font-size="10.5" font-weight="600">Flutter</text>
+  <rect x="774" y="279" width="69" height="21" rx="5" fill="#0F293A" fill-opacity="0.78" stroke="#22D3EE" stroke-opacity="0.42" />
+  <text x="808.5" y="293" text-anchor="middle" fill="#7DD3FC" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10.5" font-weight="600">Docker</text>
 
-  <rect x="831" y="275" width="67" height="21" rx="5" fill="#0F293A" fill-opacity="0.75" stroke="#22D3EE" stroke-opacity="0.40" />
-  <text x="864.5" y="289" text-anchor="middle" fill="#7DD3FC" font-family="Consolas, Courier New, monospace" font-size="10.5" font-weight="600">Git</text>
+  <rect x="850" y="279" width="69" height="21" rx="5" fill="#0F293A" fill-opacity="0.78" stroke="#22D3EE" stroke-opacity="0.42" />
+  <text x="884.5" y="293" text-anchor="middle" fill="#7DD3FC" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="10.5" font-weight="600">Pytest</text>
 
-  <!-- Bottom Generous Scanner Line -->
-  <rect x="24" y="320" width="892" height="2" rx="1" fill="#1E293B" />
-  <rect x="24" y="320" width="230" height="2" rx="1" fill="url(#scanGrad)">
-    <animate attributeName="x" values="24;686;24" dur="5.5s" repeatCount="indefinite" />
+  <!-- Bottom Scanner Line -->
+  <rect x="24" y="328" width="912" height="2" rx="1" fill="#1E293B" />
+  <rect x="24" y="328" width="236" height="2" rx="1" fill="url(#scanGrad)">
+    <animate attributeName="x" values="24;700;24" dur="5.5s" repeatCount="indefinite" />
   </rect>
 </svg>

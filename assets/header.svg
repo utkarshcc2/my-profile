@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Utkarsh Srivastava">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" role="img" aria-label="Utkarsh Srivastava">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070B14" />
-      <stop offset="52%" stop-color="#101833" />
+      <stop offset="50%" stop-color="#0F172F" />
       <stop offset="100%" stop-color="#0B192C" />
     </linearGradient>
 
@@ -12,15 +12,15 @@
 
     <linearGradient id="accentBar" x1="-100%" y1="0%" x2="200%" y2="0%">
       <stop offset="0%" stop-color="#6366F1" />
-      <stop offset="35%" stop-color="#A855F7" />
+      <stop offset="30%" stop-color="#A855F7" />
       <stop offset="50%" stop-color="#22D3EE" />
-      <stop offset="65%" stop-color="#A855F7" />
+      <stop offset="70%" stop-color="#A855F7" />
       <stop offset="100%" stop-color="#6366F1" />
       <animate attributeName="x1" values="-100%;0%;-100%" dur="6s" repeatCount="indefinite" />
       <animate attributeName="x2" values="100%;200%;100%" dur="6s" repeatCount="indefinite" />
     </linearGradient>
 
-    <radialGradient id="glow1" cx="18%" cy="25%" r="48%">
+    <radialGradient id="glow1" cx="18%" cy="22%" r="48%">
       <stop offset="0%" stop-color="#6366F1" stop-opacity="0.34" />
       <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
     </radialGradient>
@@ -29,54 +29,88 @@
       <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.26" />
       <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
     </radialGradient>
+
+    <radialGradient id="glow3" cx="50%" cy="100%" r="42%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.40" />
+    </linearGradient>
   </defs>
 
   <!-- Card Background & Subtle Grid -->
-  <rect width="1200" height="260" rx="18" fill="url(#bg)" />
-  <rect width="1200" height="260" rx="18" fill="url(#grid)" />
+  <rect width="1200" height="264" rx="18" fill="url(#bg)" />
+  <rect width="1200" height="264" rx="18" fill="url(#grid)" />
 
   <!-- Breathing Aurora Glows -->
-  <circle cx="210" cy="65" r="240" fill="url(#glow1)">
+  <circle cx="210" cy="60" r="245" fill="url(#glow1)">
     <animate attributeName="r" values="220;275;220" dur="7s" repeatCount="indefinite" />
-    <animate attributeName="opacity" values="0.85;1;0.85" dur="7s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.82;1;0.82" dur="7s" repeatCount="indefinite" />
   </circle>
-  <circle cx="1010" cy="80" r="230" fill="url(#glow2)">
+  <circle cx="1010" cy="82" r="235" fill="url(#glow2)">
     <animate attributeName="r" values="210;265;210" dur="9s" repeatCount="indefinite" />
-    <animate attributeName="opacity" values="0.75;1;0.75" dur="9s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.74;1;0.74" dur="9s" repeatCount="indefinite" />
+  </circle>
+  <rect width="1200" height="264" rx="18" fill="url(#glow3)" />
+
+  <!-- Corner HUD Accents -->
+  <path d="M 24 44 L 24 24 L 44 24" fill="none" stroke="#818CF8" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round" />
+  <path d="M 1176 44 L 1176 24 L 1156 24" fill="none" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round" />
+  <path d="M 24 220 L 24 240 L 44 240" fill="none" stroke="#A855F7" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round" />
+  <path d="M 1176 220 L 1176 240 L 1156 240" fill="none" stroke="#6366F1" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Floating Particle Dots -->
+  <circle cx="145" cy="148" r="2.2" fill="#818CF8" opacity="0.55">
+    <animate attributeName="cy" values="148;134;148" dur="5.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.3;0.75;0.3" dur="5.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="1055" cy="164" r="2.4" fill="#22D3EE" opacity="0.5">
+    <animate attributeName="cy" values="164;148;164" dur="6.4s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.25;0.75;0.25" dur="6.4s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="290" cy="70" r="1.8" fill="#C084FC" opacity="0.45">
+    <animate attributeName="opacity" values="0.2;0.7;0.2" dur="4.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="920" cy="64" r="1.8" fill="#6EE7B7" opacity="0.45">
+    <animate attributeName="opacity" values="0.2;0.75;0.2" dur="4.8s" repeatCount="indefinite" />
   </circle>
 
   <!-- Subtle Card Border -->
-  <rect x="1.5" y="1.5" width="1197" height="257" rx="17" fill="none" stroke="#818CF8" stroke-opacity="0.30" stroke-width="1.5" />
+  <rect x="1.5" y="1.5" width="1197" height="261" rx="17" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" />
 
   <!-- Top Live Status Pill -->
-  <rect x="405" y="32" width="390" height="30" rx="15" fill="#6366F1" fill-opacity="0.16" stroke="#818CF8" stroke-opacity="0.45" />
-  <circle cx="430" cy="47" r="4.5" fill="#34D399" />
-  <circle cx="430" cy="47" r="4.5" fill="none" stroke="#34D399" stroke-width="1.5">
+  <rect x="385" y="30" width="430" height="30" rx="15" fill="#6366F1" fill-opacity="0.16" stroke="#818CF8" stroke-opacity="0.45" />
+  <circle cx="412" cy="45" r="4.5" fill="#34D399" />
+  <circle cx="412" cy="45" r="4.5" fill="none" stroke="#34D399" stroke-width="1.5">
     <animate attributeName="r" values="4.5;10;4.5" dur="2.2s" repeatCount="indefinite" />
     <animate attributeName="opacity" values="0.9;0;0.9" dur="2.2s" repeatCount="indefinite" />
   </circle>
-  <text x="610" y="52" text-anchor="middle" fill="#C7D2FE" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.1">DELHI-NCR, INDIA  •  SRMIST (2023–2027)</text>
+  <text x="610" y="50" text-anchor="middle" fill="#C7D2FE" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.1">DELHI-NCR, INDIA  •  SRMIST  •  2023–2027</text>
 
   <!-- Name Title -->
-  <text x="600" y="118" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.5">Utkarsh Srivastava</text>
+  <text x="600" y="120" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-0.6">Utkarsh Srivastava</text>
 
   <!-- Shimmering Gradient Divider -->
-  <rect x="400" y="135" width="400" height="3.5" rx="2" fill="url(#accentBar)" />
+  <rect x="390" y="138" width="420" height="3.5" rx="2" fill="url(#accentBar)" />
 
   <!-- Role Subtitle -->
-  <text x="600" y="174" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19" font-weight="500">Computer Science &amp; IT Undergraduate  •  Python, AI/ML &amp; Data Analytics</text>
+  <text x="600" y="177" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19" font-weight="500">Computer Science &amp; IT Undergraduate  •  AI, Data &amp; Full-Stack Builder</text>
 
-  <!-- Rotating Interactive Tagline Ticker (Line 1 visible at t=0 as fallback) -->
-  <text x="600" y="214" text-anchor="middle" fill="#7DD3FC" font-family="Consolas, Courier New, monospace" font-size="14.5" opacity="1">
-    &gt; Generative AI  •  RAG Architectures  •  NLP  •  Sentiment Analysis
-    <animate attributeName="opacity" values="1;1;0;0;0;0;1" keyTimes="0;0.28;0.33;0.61;0.66;0.95;1" dur="12s" repeatCount="indefinite" />
+  <!-- Rotating Interactive Tagline Ticker (strictly non-overlapping fade; Line 1 visible at t=0) -->
+  <text x="600" y="218" text-anchor="middle" fill="#7DD3FC" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="14.5" opacity="1">
+    &gt; Generative AI  •  RAG Pipelines  •  Text-to-SQL  •  NLP &amp; Analytics
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.27;0.30;0.97;1" dur="12s" repeatCount="indefinite" />
   </text>
-  <text x="600" y="214" text-anchor="middle" fill="#A5B4FC" font-family="Consolas, Courier New, monospace" font-size="14.5" opacity="0">
-    &gt; Python  •  C++  •  Java  •  SQL  •  Flutter  •  FastAPI  •  Pandas
-    <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.28;0.33;0.61;0.66;0.95;1" dur="12s" repeatCount="indefinite" />
+  <text x="600" y="218" text-anchor="middle" fill="#A5B4FC" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="14.5" opacity="0">
+    &gt; 4 Live Full-Stack Apps  •  Python  •  FastAPI  •  SQLite  •  Docker
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.31;0.34;0.60;0.63;1" dur="12s" repeatCount="indefinite" />
   </text>
-  <text x="600" y="214" text-anchor="middle" fill="#6EE7B7" font-family="Consolas, Courier New, monospace" font-size="14.5" opacity="0">
-    &gt; NCA-AIIO SoAI-Certified Associate  •  Open to Internships &amp; Collaborations
-    <animate attributeName="opacity" values="0;0;0;0;1;1;0" keyTimes="0;0.28;0.33;0.61;0.66;0.95;1" dur="12s" repeatCount="indefinite" />
+  <text x="600" y="218" text-anchor="middle" fill="#6EE7B7" font-family="Consolas, ui-monospace, Courier New, monospace" font-size="14.5" opacity="0">
+    &gt; 2× Oracle Cloud Certified  •  Open to SWE &amp; AI/ML Internships
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.64;0.67;0.93;0.96;1" dur="12s" repeatCount="indefinite" />
   </text>
 </svg>
